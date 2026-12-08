@@ -1,0 +1,6 @@
+{
+  "name": "Obrador Dulce — Inventario y Ventas de Tortas",
+  "description": "Sistema integral de punto de venta, control de inventario y registro de movimientos para pastelería y venta de tortas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
